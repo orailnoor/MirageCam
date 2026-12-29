@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+
+# Snapshots, events, the access key and the HTTPS key. Never publish these.
+data/
+.bridge/
